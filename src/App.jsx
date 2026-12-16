@@ -5,7 +5,7 @@ import BrowsePage from "./pages/BrowsePage";
 import EventDetailPage from "./pages/EventDetailPage";
 import SavedPage from "./pages/SavedPage";
 import CreateEventPage from "./pages/CreateEventPage";
-import CalendarPage from "./pages/CalenderPage";
+import CalendarPage from "./Pages/CalendarPage";
 
 export default function App() {
   return (

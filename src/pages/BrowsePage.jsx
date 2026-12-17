@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { useEvents } from "../context/EventsContext";
-import EventCard from "../components/EventCard";
+import EventCard from "../components/EventCard"; 
 
 const categories = ["all", "music", "tech", "food", "art", "community", "sports"];
 
